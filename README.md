@@ -9,6 +9,7 @@ A remoção de fundo opcional roda **100% no navegador do próprio usuário** (s
 - **Exclusivo VIP elegível:** valida no servidor se o membro pertence ao grupo configurado em `westan_profile_stickers_vip_group` (padrão: `vip_elegivel`).
 - **Persistência pública no perfil:** salva até 4 stickers por usuário em `UserCustomField` e os serializa no perfil para que todos os visitantes vejam.
 - **Proxy CORS seguro (`GET /westan-stickers/fetch-image`):** permite que o recorte de fundo no navegador funcione até com URLs externas que bloqueiam CORS, validando contra SSRF (`FinalDestination::SSRFDetector`) e restringindo a `image/png`, `image/jpeg`, `image/webp` e `image/gif`.
+- **Página isolada de remoção de fundo (`GET /westan-stickers/bg-removal-frame`):** a biblioteca de remoção de fundo precisa de `'unsafe-eval'`, que o CSP do fórum proíbe. O tema abre esta página num iframe invisível, que tem um CSP próprio liberando isso só nela; o resto do fórum continua protegido. A página não lê dados do usuário: só recebe a imagem por `postMessage` da própria origem e devolve o recorte.
 
 ## Instalação no Discourse (Docker)
 

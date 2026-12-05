@@ -2,7 +2,7 @@
 
 # name: westan-profile-stickers
 # about: Peelable profile stickers around avatar for eligible VIP members (with CORS image proxy for in-browser background removal)
-# version: 1.0.0
+# version: 1.1.0
 # authors: Westan
 
 enabled_site_setting :westan_profile_stickers_enabled
