@@ -1,0 +1,4 @@
+pt_BR:
+  site_settings:
+    westan_profile_stickers_enabled: "Ativar stickers de perfil ao redor do avatar no Westan"
+    westan_profile_stickers_vip_group: "Nome do grupo VIP elegível para adicionar e exibir stickers no perfil (ex.: vip_elegivel)"

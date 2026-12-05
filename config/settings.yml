@@ -1,0 +1,7 @@
+plugins:
+  westan_profile_stickers_enabled:
+    default: true
+    client: true
+  westan_profile_stickers_vip_group:
+    default: "vip_elegivel"
+    client: false

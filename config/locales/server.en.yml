@@ -1,0 +1,4 @@
+en:
+  site_settings:
+    westan_profile_stickers_enabled: "Enable Westan profile stickers around user avatars"
+    westan_profile_stickers_vip_group: "Group name allowed to add and display profile stickers (e.g. vip_elegivel)"
